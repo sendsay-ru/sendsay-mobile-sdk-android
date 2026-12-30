@@ -17,7 +17,7 @@ buildscript {
             url 'https://developer.huawei.com/repo/'
         }
         maven {
-            url "https://artifactory-external.vkpartner.ru/artifactory/maven/"
+            url "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
         }
     }
 
@@ -47,7 +47,7 @@ allprojects {
         google()
         mavenCentral()
         maven {url 'https://developer.huawei.com/repo/'}
-        maven {url 'https://artifactory-external.vkpartner.ru/artifactory/maven/'}
+        maven {url 'https://nexus-external.rustore.ru/repository/maven-rustore-exposed/'}
     }
 }
 

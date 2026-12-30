@@ -136,7 +136,7 @@ dependencies {
     fcmImplementation 'com.google.firebase:firebase-analytics-ktx:21.2.0'
     hmsImplementation 'com.huawei.agconnect:agconnect-core:1.8.1.302'
     hmsImplementation 'com.huawei.hms:push:6.13.0.300'
-    rsmImplementation 'ru.rustore.sdk:pushclient:7.2.0'
+    rsmImplementation 'ru.rustore.sdk:pushclient:7.6.1'
     implementation 'com.squareup.okhttp3:okhttp:4.12.0'
     implementation 'com.google.code.gson:gson:2.10.1'
     implementation "com.github.chuckerteam.chucker:library:4.1.0"
